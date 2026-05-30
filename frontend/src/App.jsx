@@ -527,7 +527,7 @@ function BrandBar() {
         <span className="divider" />
         <strong>AIESEC</strong>
       </div>
-      <span className="team-tag">Team BULTI / May 2026</span>
+      <span className="team-tag">Team BULT / May 2026</span>
     </header>
   );
 }
@@ -796,7 +796,7 @@ function Footer() {
     <footer className="footer">
       <MastercardMark />
       <span>Mastercard Data Quest case solution</span>
-      <span>Team BULTI / AIESEC / May 2026</span>
+      <span>Team BULT / AIESEC / May 2026</span>
     </footer>
   );
 }

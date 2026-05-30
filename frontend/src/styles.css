@@ -85,28 +85,41 @@ main {
 
 .mc-mark {
   position: relative;
-  display: inline-grid;
-  grid-template-columns: 24px 24px;
-  align-items: center;
+  display: inline-block;
+  flex: 0 0 auto;
+  isolation: isolate;
   width: 62px;
   height: 38px;
 }
 
 .mc-mark span {
   display: block;
+  position: absolute;
+  top: 2px;
   width: 34px;
   height: 34px;
   border-radius: 50%;
 }
 
 .mc-mark span:first-child {
+  left: 5px;
   background: var(--red);
 }
 
 .mc-mark span:last-child {
-  margin-left: -10px;
+  left: 23px;
   background: var(--orange);
-  mix-blend-mode: screen;
+}
+
+.mc-mark::after {
+  content: "";
+  position: absolute;
+  top: 2px;
+  left: 23px;
+  width: 16px;
+  height: 34px;
+  border-radius: 999px;
+  background: #ff5f00;
 }
 
 .hero-shell {
@@ -208,6 +221,7 @@ h1 {
   display: block;
   width: max-content;
   max-width: 100%;
+  padding-inline: 0.06em 0.03em;
   background:
     linear-gradient(90deg, #ffffff 0%, #fff3d4 34%, var(--orange) 68%, var(--red) 100%);
   background-clip: text;
