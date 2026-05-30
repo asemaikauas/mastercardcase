@@ -31,3 +31,8 @@ Thumbs.db
 .idea/
 *.swp
 *.swo
+
+/hypothesis/
+
+/datasets
+start.ipynb
