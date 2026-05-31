@@ -11,6 +11,8 @@ import rankEnsemblePercentiles from "./assets/notebook/rank-ensemble-percentiles
 import topFeatureContributions from "./assets/notebook/top-feature-contributions.png";
 import topOverlapDiagnostics from "./assets/notebook/top-overlap-diagnostics.png";
 import workflowDecisionMap from "./assets/notebook/workflow-decision-map.png";
+import aiesecLogo from "../../logos/aiesec.png";
+import mastercardLogo from "../../logos/mastercard.png";
 
 const pipeline = [
   {
@@ -510,12 +512,9 @@ const removedHypotheses = [
   },
 ];
 
-function MastercardMark() {
+function BrandLogo({ src, alt, className }) {
   return (
-    <span className="mc-mark" aria-label="Mastercard visual mark">
-      <span />
-      <span />
-    </span>
+    <img className={`brand-logo ${className}`} src={src} alt={alt} />
   );
 }
 
@@ -523,9 +522,9 @@ function BrandBar() {
   return (
     <header className="brand-bar">
       <div className="brand-lockup">
-        <MastercardMark />
+        <BrandLogo src={mastercardLogo} alt="Mastercard" className="mastercard-logo" />
         <span className="divider" />
-        <strong>AIESEC</strong>
+        <BrandLogo src={aiesecLogo} alt="AIESEC" className="aiesec-logo" />
       </div>
       <span className="team-tag">Team BULT / May 2026</span>
     </header>
@@ -794,7 +793,10 @@ function MlSolution() {
 function Footer() {
   return (
     <footer className="footer">
-      <MastercardMark />
+      <div className="footer-logos">
+        <BrandLogo src={mastercardLogo} alt="Mastercard" className="mastercard-logo" />
+        <BrandLogo src={aiesecLogo} alt="AIESEC" className="aiesec-logo" />
+      </div>
       <span>Mastercard Data Quest case solution</span>
       <span>Team BULT / AIESEC / May 2026</span>
     </footer>
